@@ -289,6 +289,7 @@ function startQuiz(type) {
     }
 }
 
+// this function resets view back to main menu
 function quitQuiz() {
     document.getElementById('quiz-active').classList.add('hidden');
     document.getElementById('quiz-result').classList.add('hidden');
